@@ -39,9 +39,11 @@
 - 系统时间未同步，消息ID异常。
 
 **🔧 解决方案**  
-1. **时间校准**（Windows）：  
+1. **时间校准**（`Windows`）：  
    - `Win + R` → 输入 `timedate.cpl`  
-   - 启用 **Internet时间同步。**（服务器：`time.windows.com`）  
+   - 打开`Internet时间`。
+   - 找到`time.windows.com`点击同步。
+   - 再次打开软件重试。
 2. **重启生效** → 重新运行软件。
 
 ---
