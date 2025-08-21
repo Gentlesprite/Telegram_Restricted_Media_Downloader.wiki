@@ -34,7 +34,7 @@
 
 ---
 
-#### **【问题4】✦ 报错 `[16] The msg_id is too low`或`[17] The msg_id is too high`**
+#### **【问题4】✦ 报错 `[16] The msg_id is too low`或`[17] The msg_id is too high`或遇到**软件配置完成**后**长时间**没反应的情况**
 **🚨 问题原因**  
 - 系统时间未同步，消息ID异常。
 
