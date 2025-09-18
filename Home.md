@@ -138,7 +138,7 @@
   - 并且可通过`[帮助页面]`->`[设置]`->`[上传设置]`进行修改(**重新注册或注销监听转发后生效**)。
 
 ---
-#### **【问题14】✦ ERROR 运行出错,原因:"0" `KeyError: 0`**
+#### **【问题14】✦ ERROR 运行出错,原因:"0" `KeyError: 0`或`pyrogram.connection.connection.connect:68 - Unable to connect due to network issues:Connection timed out`或ERROR rich:run:1504 - 登录时遇到错误,原因:""**
 **🚨 问题原因**  
 - 当前在`软件配置的代理`可能是错误的，以及`VPN`软件**是否允许**当前设置的代理端口连接(最有可能的原因)。
 - 当前使用的`本地网络`异常。
